@@ -3,15 +3,6 @@ VERSION:2.0
 PRODID:-//BananoneUni//IT
 X-WR-CALNAME:BananoneUni
 BEGIN:VEVENT
-UID:easyacademy-lezioni-chiusura-07-12-2026-Sospensione delle attività didattiche@bananoneuni
-DTSTAMP:20261207T070512Z
-DTSTART:20261206T230000Z
-DTEND:20261207T225900Z
-SUMMARY:Sospensione delle attività didattiche
-LOCATION:
-DESCRIPTION: · 
-END:VEVENT
-BEGIN:VEVENT
 UID:easyacademy-lezioni-chiusura-08-12-2026-FESTIVITÀ:<br><br>lezioni non previste@bananoneuni
 DTSTAMP:20261207T070512Z
 DTSTART:20261207T230000Z
